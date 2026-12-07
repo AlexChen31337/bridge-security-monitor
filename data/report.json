@@ -1,29 +1,29 @@
 {
   "meta": {
-    "generatedAt": "2026-11-30T20:43:55.625Z",
+    "generatedAt": "2026-12-07T21:18:06.966Z",
     "model": "gpt-4o-mini",
     "bridgesAnalyzed": 80
   },
   "summary": {
     "totalBridges": 80,
-    "totalTVL": 44106227511.94468,
+    "totalTVL": 37056181618.97142,
     "riskBreakdown": {
       "CRITICAL": 1,
       "HIGH": 5,
-      "MEDIUM": 20,
-      "LOW": 54
+      "MEDIUM": 19,
+      "LOW": 55
     },
-    "totalVolume24h": 1122197373.7868483,
-    "totalVolume7d": 1758715971.9648693
+    "totalVolume24h": 612336960.6531906,
+    "totalVolume7d": 4930107764.592448
   },
-  "report": "## 🌰 Bridge Security Intelligence Brief — Mon Nov 30 2026\n\n**Executive Summary:** Cross-chain bridges remain the highest-value attack surface in DeFi, with over $2.85B stolen in recorded exploits. This week's scan of 80 active bridges identifies 1 protocols at CRITICAL risk and 5 at HIGH risk, collectively securing $44.1B in total value locked.\n\n**Risk Landscape:** Multichain leads the CRITICAL-risk category with a score of 70/100, operating across 54 chains. Historical data demonstrates that validator key compromise remains the single most devastating attack vector — the Ronin ($625M) and Multichain ($125M) hacks both resulted from insufficient key management. Bridges with multi-chain architectures face multiplicative risk: each chain integration adds relay trust assumptions, additional smart contract surface, and potential state divergence vulnerabilities.\n\n**Capital Concentration:** WBTC holds approximately $6.9B in bridge TVL, representing an economically compelling target. At historical exploit-to-TVL ratios, a successful attack against any top-5 bridge could net an attacker $100M–$500M. This economics reality justifies sustained adversarial investment in reconnaissance — defenders must assume they are continuously targeted.\n\n**Key Takeaways:**\n🌰 Validator key management (HSMs, geographic distribution, ≥7/10 multi-sig) is non-negotiable for bridges holding >$100M TVL\n🌰 Previously exploited bridges carry 40%+ recurrence risk — require complete architecture review before redeployment\n🌰 Monitor volume anomalies (>3× daily baseline) as early indicators of in-progress drains\n🌰 Smart contract upgradeability without 48-72h timelocks is a critical unmitigated risk factor",
+  "report": "## 🌰 Bridge Security Intelligence Brief — Mon Dec 07 2026\n\n**Executive Summary:** Cross-chain bridges remain the highest-value attack surface in DeFi, with over $2.85B stolen in recorded exploits. This week's scan of 80 active bridges identifies 1 protocols at CRITICAL risk and 5 at HIGH risk, collectively securing $37.1B in total value locked.\n\n**Risk Landscape:** Multichain leads the CRITICAL-risk category with a score of 70/100, operating across 54 chains. Historical data demonstrates that validator key compromise remains the single most devastating attack vector — the Ronin ($625M) and Multichain ($125M) hacks both resulted from insufficient key management. Bridges with multi-chain architectures face multiplicative risk: each chain integration adds relay trust assumptions, additional smart contract surface, and potential state divergence vulnerabilities.\n\n**Capital Concentration:** LayerZero V2 holds approximately $6.7B in bridge TVL, representing an economically compelling target. At historical exploit-to-TVL ratios, a successful attack against any top-5 bridge could net an attacker $100M–$500M. This economics reality justifies sustained adversarial investment in reconnaissance — defenders must assume they are continuously targeted.\n\n**Key Takeaways:**\n🌰 Validator key management (HSMs, geographic distribution, ≥7/10 multi-sig) is non-negotiable for bridges holding >$100M TVL\n🌰 Previously exploited bridges carry 40%+ recurrence risk — require complete architecture review before redeployment\n🌰 Monitor volume anomalies (>3× daily baseline) as early indicators of in-progress drains\n🌰 Smart contract upgradeability without 48-72h timelocks is a critical unmitigated risk factor",
   "topRiskBridges": [
     {
       "name": "Multichain",
       "riskScore": 70,
       "riskLevel": "CRITICAL",
       "chainCount": 54,
-      "tvl": 34047038.226297714,
+      "tvl": 31230082.629961703,
       "exploitHistory": {
         "found": true,
         "details": {

@@ -3,20 +3,20 @@
     "description": "🌰 Bridge Security Monitor — live bridge risk scores",
     "source": "DeFiLlama Protocols API (https://api.llama.fi/protocols)",
     "methodology": "Risk score = TVL exposure (0-40) + exploit history (0-40) + chain surface area (0-20)",
-    "generatedAt": "2026-11-30T20:43:55.502Z"
+    "generatedAt": "2026-12-07T21:18:06.839Z"
   },
   "summary": {
     "totalBridges": 80,
     "byRiskLevel": {
       "CRITICAL": 1,
       "HIGH": 5,
-      "MEDIUM": 20,
-      "LOW": 54
+      "MEDIUM": 19,
+      "LOW": 55
     },
-    "totalTVL": 44106227511.94468,
-    "totalVolume24h": 1122197373.7868483,
-    "totalVolume7d": 1758715971.9648693,
-    "fetchedAt": "2026-11-30T20:43:55.501Z"
+    "totalTVL": 37056181618.97142,
+    "totalVolume24h": 612336960.6531906,
+    "totalVolume7d": 4930107764.592448,
+    "fetchedAt": "2026-12-07T21:18:06.839Z"
   },
   "bridges": [
     {
@@ -30,15 +30,15 @@
         "Arbitrum",
         "Optimism",
         "Avalanche",
+        "Fantom",
         "Klaytn",
         "Cronos",
-        "Fantom",
         "Kucoin",
         "Arbitrum Nova",
         "IoTeX",
         "Bittorrent",
-        "Fuse",
         "Kava",
+        "Fuse",
         "Metis",
         "xDai",
         "Telos",
@@ -72,18 +72,18 @@
         "DFK",
         "GodwokenV1",
         "Harmony",
-        "OntologyEVM",
-        "Syscoin",
-        "Shiden",
-        "EthereumClassic",
         "Velas",
-        "Bitgert"
+        "EthereumClassic",
+        "Shiden",
+        "Bitgert",
+        "OntologyEVM",
+        "Syscoin"
       ],
       "chainCount": 54,
-      "tvl": 34047038.226297714,
-      "volume24h": 451986.9660867075,
-      "volume7d": 1242735.7034393433,
-      "volume30d": 6809407.645259543,
+      "tvl": 31230082.629961703,
+      "volume24h": 10770.829260389726,
+      "volume7d": 2693680.8058998613,
+      "volume30d": 6246016.525992341,
       "riskScore": 70,
       "riskLevel": "CRITICAL",
       "exploitHistory": {
@@ -102,61 +102,61 @@
       "chains": [
         "Ethereum",
         "Arbitrum",
-        "ApeChain",
         "Base",
+        "ApeChain",
         "Tron",
         "Binance",
-        "Flare",
         "Solana",
-        "Stable",
         "Citrea",
-        "Plasma",
-        "Polygon",
+        "Flare",
+        "Stable",
         "Hyperliquid L1",
+        "Polygon",
         "Peaq",
+        "Plasma",
+        "Somnia",
         "Gensyn",
         "Abstract",
         "Fraxtal",
         "Hemi",
-        "Somnia",
         "Avalanche",
         "TAC",
         "Kava",
         "zkSync Era",
-        "0G",
         "Sei",
+        "0G",
         "Goat",
         "Optimism",
         "Fantom",
+        "Mantle",
         "Metis",
         "RSK",
         "Chiliz",
-        "Mantle",
         "Telos",
         "Celo",
         "Robinhood Chain",
+        "Soneium",
         "Linea",
         "Katana",
         "Cronos",
-        "Scroll",
         "Unichain",
-        "Soneium",
+        "Scroll",
         "Berachain",
         "Vana",
         "Ink",
         "Sonic",
         "Redbelly",
-        "Conflux",
         "Flow",
+        "Conflux",
         "Astar",
         "CORE",
         "Mode",
-        "Plume Mainnet",
         "Story",
         "Manta",
         "xDai",
         "XDC",
         "LightLink",
+        "Plume Mainnet",
         "Monad",
         "XPLA",
         "X Layer",
@@ -185,18 +185,18 @@
         "KiteAI",
         "TomoChain",
         "Rayls",
-        "Apex Fusion",
-        "zkVerify",
-        "Irys",
-        "Bittensor EVM",
         "Nibiru",
+        "Apex Fusion",
+        "Irys",
+        "zkVerify",
+        "Bittensor EVM",
         "Klaytn"
       ],
       "chainCount": 91,
-      "tvl": 6850375600.969574,
-      "volume24h": 13831464.562387878,
-      "volume7d": 342518780.0484787,
-      "volume30d": 1370075120.193915,
+      "tvl": 6684255836.756981,
+      "volume24h": 5774023.176013047,
+      "volume7d": 162091404.64963093,
+      "volume30d": 1336851167.3513963,
       "riskScore": 60,
       "riskLevel": "HIGH",
       "exploitHistory": {
@@ -215,75 +215,33 @@
         "Hyperliquid L1",
         "Base",
         "Arbitrum",
-        "Ronin",
         "Bittensor EVM",
+        "Ronin",
+        "0G",
         "Pharos",
         "Optimism",
         "Binance",
-        "0G",
         "BOB",
-        "Astar",
         "World Chain",
         "zkSync Era",
         "Polygon",
+        "Astar",
         "Linea",
         "HashKey Chain",
         "Shibarium",
         "Sonic"
       ],
       "chainCount": 21,
-      "tvl": 1635459304.0053937,
-      "volume24h": 10482543.793209726,
-      "volume7d": 73712127.1803047,
-      "volume30d": 327091860.8010788,
+      "tvl": 1565536977.0136232,
+      "volume24h": 15404933.129984165,
+      "volume7d": 66863367.38920835,
+      "volume30d": 313107395.4027247,
       "riskScore": 60,
       "riskLevel": "HIGH",
       "exploitHistory": {
         "found": false
       },
       "url": "https://chain.link/cross-chain"
-    },
-    {
-      "id": "1541",
-      "name": "Portal",
-      "slug": "portal",
-      "chains": [
-        "Ethereum",
-        "Binance",
-        "Algorand",
-        "Solana",
-        "Polygon",
-        "Near",
-        "Avalanche",
-        "Sui",
-        "Base",
-        "Arbitrum",
-        "Optimism",
-        "Aptos",
-        "Celo",
-        "Klaytn",
-        "Terra",
-        "Oasis",
-        "Aurora",
-        "Fantom",
-        "Karura",
-        "Acala",
-        "Moonbeam",
-        "Terra2",
-        "Injective",
-        "XPLA"
-      ],
-      "chainCount": 24,
-      "tvl": 1163730640.633695,
-      "volume24h": 31631921.53137159,
-      "volume7d": 1590425.3034825854,
-      "volume30d": 232746128.126739,
-      "riskScore": 60,
-      "riskLevel": "HIGH",
-      "exploitHistory": {
-        "found": false
-      },
-      "url": "https://portalbridge.com"
     },
     {
       "id": "1682",
@@ -296,10 +254,10 @@
         "Evmos"
       ],
       "chainCount": 4,
-      "tvl": 265803.22375512257,
-      "volume24h": 11669.818326857914,
-      "volume7d": 8775.951719934843,
-      "volume30d": 53160.64475102452,
+      "tvl": 312776.146040133,
+      "volume24h": 7779.180767857768,
+      "volume7d": 56964.55812049888,
+      "volume30d": 62555.229208026605,
       "riskScore": 60,
       "riskLevel": "HIGH",
       "exploitHistory": {
@@ -323,16 +281,58 @@
         "Litecoin"
       ],
       "chainCount": 5,
-      "tvl": 6489714214.747551,
-      "volume24h": 136921590.66639227,
-      "volume7d": 14276294.32083139,
-      "volume30d": 1297942842.9495103,
+      "tvl": 3231250126.852653,
+      "volume24h": 93087764.57094555,
+      "volume7d": 1622400023.9376917,
+      "volume30d": 646250025.3705306,
       "riskScore": 50,
       "riskLevel": "HIGH",
       "exploitHistory": {
         "found": false
       },
       "url": "https://help.coinbase.com/en/exchange/crypto-transfers/wrapped-assets"
+    },
+    {
+      "id": "1541",
+      "name": "Portal",
+      "slug": "portal",
+      "chains": [
+        "Ethereum",
+        "Solana",
+        "Binance",
+        "Polygon",
+        "Near",
+        "Avalanche",
+        "Sui",
+        "Base",
+        "Arbitrum",
+        "Algorand",
+        "Optimism",
+        "Aptos",
+        "Celo",
+        "Klaytn",
+        "Terra",
+        "Oasis",
+        "Aurora",
+        "Fantom",
+        "Karura",
+        "Acala",
+        "Moonbeam",
+        "Terra2",
+        "Injective",
+        "XPLA"
+      ],
+      "chainCount": 24,
+      "tvl": 877121495.6821815,
+      "volume24h": 14222508.595440049,
+      "volume7d": 216021674.70572975,
+      "volume30d": 175424299.1364363,
+      "riskScore": 50,
+      "riskLevel": "HIGH",
+      "exploitHistory": {
+        "found": false
+      },
+      "url": "https://portalbridge.com"
     },
     {
       "id": "2",
@@ -342,10 +342,10 @@
         "Bitcoin"
       ],
       "chainCount": 1,
-      "tvl": 6854141547.431812,
-      "volume24h": 250593316.65421456,
-      "volume7d": 287702943.83811563,
-      "volume30d": 1370828309.4863625,
+      "tvl": 5604974249.890467,
+      "volume24h": 147220171.33132035,
+      "volume7d": 1021506557.4693195,
+      "volume30d": 1120994849.9780934,
       "riskScore": 45,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
@@ -362,35 +362,16 @@
         "Arbitrum"
       ],
       "chainCount": 2,
-      "tvl": 5662560701.882502,
-      "volume24h": 26663830.214999013,
-      "volume7d": 27791649.574095756,
-      "volume30d": 1132512140.3765004,
+      "tvl": 5546600787.607432,
+      "volume24h": 31119335.575488787,
+      "volume7d": 113585246.27120803,
+      "volume30d": 1109320157.5214865,
       "riskScore": 45,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
         "found": false
       },
       "url": "https://app.hyperliquid.xyz"
-    },
-    {
-      "id": "5033",
-      "name": "Binance Bitcoin",
-      "slug": "binance-bitcoin",
-      "chains": [
-        "Bitcoin"
-      ],
-      "chainCount": 1,
-      "tvl": 3974153361.3324356,
-      "volume24h": 136977312.1567288,
-      "volume7d": 209387311.83521417,
-      "volume30d": 794830672.2664871,
-      "riskScore": 45,
-      "riskLevel": "MEDIUM",
-      "exploitHistory": {
-        "found": false
-      },
-      "url": "https://www.binance.com/en/collateral-btokens"
     },
     {
       "id": "5901",
@@ -400,16 +381,35 @@
         "Ethereum"
       ],
       "chainCount": 1,
-      "tvl": 3562986549.2504215,
-      "volume24h": 31238285.25779539,
-      "volume7d": 186791276.08264664,
-      "volume30d": 712597309.8500843,
+      "tvl": 3467285266.8286495,
+      "volume24h": 526829.9083553057,
+      "volume7d": 80463249.47527768,
+      "volume30d": 693457053.3657299,
       "riskScore": 45,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
         "found": false
       },
       "url": "https://usdt0.to"
+    },
+    {
+      "id": "5033",
+      "name": "Binance Bitcoin",
+      "slug": "binance-bitcoin",
+      "chains": [
+        "Bitcoin"
+      ],
+      "chainCount": 1,
+      "tvl": 3244897106.689726,
+      "volume24h": 85230419.74879771,
+      "volume7d": 595437894.7097635,
+      "volume30d": 648979421.3379452,
+      "riskScore": 45,
+      "riskLevel": "MEDIUM",
+      "exploitHistory": {
+        "found": false
+      },
+      "url": "https://www.binance.com/en/collateral-btokens"
     },
     {
       "id": "694",
@@ -419,10 +419,10 @@
         "Tron"
       ],
       "chainCount": 1,
-      "tvl": 1829963161.14,
-      "volume24h": 44928578.43682373,
-      "volume7d": 97018215.67227733,
-      "volume30d": 365992632.22800004,
+      "tvl": 1549346174.83,
+      "volume24h": 39667525.842899054,
+      "volume7d": 237585577.43909633,
+      "volume30d": 309869234.966,
       "riskScore": 45,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
@@ -445,39 +445,16 @@
         "Avalanche"
       ],
       "chainCount": 8,
-      "tvl": 842164081.5862404,
-      "volume24h": 26462709.951220058,
-      "volume7d": 22412247.86717578,
-      "volume30d": 168432816.3172481,
+      "tvl": 843288413.4463983,
+      "volume24h": 6743399.955986326,
+      "volume7d": 14020222.794740714,
+      "volume30d": 168657682.68927968,
       "riskScore": 45,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
         "found": false
       },
       "url": "https://hyperunit.xyz/deposit"
-    },
-    {
-      "id": "4847",
-      "name": "Aster Bridge",
-      "slug": "aster-bridge",
-      "chains": [
-        "Binance",
-        "Ethereum",
-        "Arbitrum",
-        "Solana",
-        "Scroll"
-      ],
-      "chainCount": 5,
-      "tvl": 592408639.6403245,
-      "volume24h": 55640146.403587915,
-      "volume7d": 40547516.60250638,
-      "volume30d": 118481727.9280649,
-      "riskScore": 40,
-      "riskLevel": "MEDIUM",
-      "exploitHistory": {
-        "found": false
-      },
-      "url": "https://www.asterdex.com"
     },
     {
       "id": "4620",
@@ -498,10 +475,10 @@
         "BOB"
       ],
       "chainCount": 12,
-      "tvl": 338287827.0345894,
-      "volume24h": 11769722.073746799,
-      "volume7d": 18983053.618481625,
-      "volume30d": 67657565.40691788,
+      "tvl": 277794268.2124135,
+      "volume24h": 7926086.125160142,
+      "volume7d": 49029946.252083704,
+      "volume30d": 55558853.6424827,
       "riskScore": 40,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
@@ -519,7 +496,6 @@
         "Tron",
         "Bitcoin",
         "Arbitrum",
-        "Binance",
         "Base",
         "Polygon",
         "xDai",
@@ -527,9 +503,10 @@
         "Litecoin",
         "TON",
         "Doge",
-        "Optimism",
-        "Dash",
         "Sui",
+        "Dash",
+        "Binance",
+        "Optimism",
         "Monad",
         "Cardano",
         "Solana",
@@ -542,10 +519,10 @@
         "Aptos"
       ],
       "chainCount": 26,
-      "tvl": 155777455.1910397,
-      "volume24h": 703936.0083905496,
-      "volume7d": 2507769.828439522,
-      "volume30d": 31155491.038207944,
+      "tvl": 152704334.99219546,
+      "volume24h": 3949078.2323492877,
+      "volume7d": 2588776.856167843,
+      "volume30d": 30540866.998439092,
       "riskScore": 40,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
@@ -566,13 +543,13 @@
         "Arbitrum",
         "Polygon",
         "Cosmos",
+        "Avalanche",
         "Osmosis",
         "Regen",
-        "Avalanche",
-        "Filecoin",
         "Fantom",
-        "Persistence",
+        "Filecoin",
         "Celestia",
+        "Persistence",
         "Agoric",
         "Sei",
         "Celo",
@@ -600,14 +577,14 @@
         "Evmos",
         "Kujira",
         "Migaloo",
-        "XRPL EVM",
-        "Linea"
+        "Linea",
+        "XRPL EVM"
       ],
       "chainCount": 44,
-      "tvl": 119280397.87854469,
-      "volume24h": 1307494.1036886363,
-      "volume7d": 1209193.192640585,
-      "volume30d": 23856079.57570894,
+      "tvl": 113962885.21768892,
+      "volume24h": 559242.4625568157,
+      "volume7d": 4293782.205270943,
+      "volume30d": 22792577.043537784,
       "riskScore": 40,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
@@ -623,10 +600,10 @@
         "Bitcoin"
       ],
       "chainCount": 1,
-      "tvl": 724338007.9727947,
-      "volume24h": 18935653.483585574,
-      "volume7d": 37979903.22861949,
-      "volume30d": 144867601.59455892,
+      "tvl": 594067859.5188903,
+      "volume24h": 17202846.813860506,
+      "volume7d": 109040568.23203537,
+      "volume30d": 118813571.90377806,
       "riskScore": 35,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
@@ -635,24 +612,27 @@
       "url": "https://www.kraken.com/kbtc"
     },
     {
-      "id": "6042",
-      "name": "Lighter Bridge",
-      "slug": "lighter-bridge",
+      "id": "4847",
+      "name": "Aster Bridge",
+      "slug": "aster-bridge",
       "chains": [
+        "Binance",
         "Ethereum",
-        "Arbitrum"
+        "Arbitrum",
+        "Solana",
+        "Scroll"
       ],
-      "chainCount": 2,
-      "tvl": 505374862.014079,
-      "volume24h": 1423379.7152135342,
-      "volume7d": 8236229.575731486,
-      "volume30d": 101074972.4028158,
-      "riskScore": 35,
+      "chainCount": 5,
+      "tvl": 482065509.5909588,
+      "volume24h": 23476846.95924611,
+      "volume7d": 89790414.3487919,
+      "volume30d": 96413101.91819176,
+      "riskScore": 30,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
         "found": false
       },
-      "url": "https://app.lighter.xyz"
+      "url": "https://www.asterdex.com"
     },
     {
       "id": "4124",
@@ -665,10 +645,10 @@
         "Zkfair"
       ],
       "chainCount": 4,
-      "tvl": 293267505.29388875,
-      "volume24h": 10022634.909715148,
-      "volume7d": 5649301.851143236,
-      "volume30d": 58653501.05877775,
+      "tvl": 412714165.7761053,
+      "volume24h": 47115000.21716347,
+      "volume7d": 168096798.81259927,
+      "volume30d": 82542833.15522106,
       "riskScore": 30,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
@@ -683,28 +663,28 @@
       "chains": [
         "Base",
         "Arbitrum",
-        "Binance",
         "Ethereum",
-        "Bitcoin",
+        "Binance",
         "Solana",
         "Hyperliquid L1",
-        "Polygon",
+        "Bitcoin",
         "Robinhood Chain",
+        "Polygon",
         "Arc",
         "Litecoin",
         "Sui",
-        "Avalanche",
-        "Stellar",
         "Ripple",
+        "Stellar",
         "Doge",
-        "TON",
-        "Cardano"
+        "Avalanche",
+        "Cardano",
+        "TON"
       ],
       "chainCount": 18,
-      "tvl": 48326179.07821117,
-      "volume24h": 1040290.3734442976,
-      "volume7d": 2819305.98825257,
-      "volume30d": 9665235.815642236,
+      "tvl": 39903228.75553798,
+      "volume24h": 709954.107314261,
+      "volume7d": 6954882.8385172235,
+      "volume30d": 7980645.751107596,
       "riskScore": 30,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
@@ -717,32 +697,32 @@
       "name": "Orderly Bridge",
       "slug": "orderly-bridge",
       "chains": [
-        "Solana",
         "Ethereum",
+        "Solana",
         "Binance",
         "Berachain",
         "Arbitrum",
         "Near",
         "Optimism",
-        "Avalanche",
-        "Base",
-        "X Layer",
         "Polygon",
+        "Avalanche",
+        "X Layer",
+        "Base",
         "Sei",
         "Mantle",
         "Sonic",
-        "Abstract",
         "ADI",
         "Story",
+        "Abstract",
         "Morph",
         "Mode",
         "Plume"
       ],
       "chainCount": 20,
-      "tvl": 17113760.51373253,
-      "volume24h": 126840.06740662726,
-      "volume7d": 782080.2779121216,
-      "volume30d": 3422752.102746506,
+      "tvl": 14099090.762523128,
+      "volume24h": 133806.26199805,
+      "volume7d": 2471162.5598865985,
+      "volume30d": 2819818.1525046257,
       "riskScore": 30,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
@@ -781,15 +761,15 @@
         "Milkomeda",
         "Oasis",
         "REI",
-        "Shiden",
         "Syscoin",
+        "Shiden",
         "Astar"
       ],
       "chainCount": 29,
-      "tvl": 10310208.51921617,
-      "volume24h": 84240.94645963963,
-      "volume7d": 274941.0035721192,
-      "volume30d": 2062041.703843234,
+      "tvl": 9752244.063827664,
+      "volume24h": 14825.509661500208,
+      "volume7d": 541856.7318837637,
+      "volume30d": 1950448.8127655329,
       "riskScore": 30,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
@@ -815,10 +795,10 @@
         "Silicon zkEVM"
       ],
       "chainCount": 11,
-      "tvl": 5729735.484465316,
-      "volume24h": 132863.63049916294,
-      "volume7d": 162329.07572995106,
-      "volume30d": 1145947.0968930633,
+      "tvl": 4939346.3304079985,
+      "volume24h": 97438.63027368337,
+      "volume7d": 680083.8065053694,
+      "volume30d": 987869.2660815998,
       "riskScore": 30,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
@@ -832,12 +812,12 @@
       "slug": "wan-bridge",
       "chains": [
         "Cardano",
-        "Bitcoin",
-        "Ripple",
         "Solana",
+        "Ripple",
+        "Bitcoin",
         "Ethereum",
-        "Arbitrum",
         "Binance",
+        "Arbitrum",
         "Optimism",
         "Avalanche",
         "Base",
@@ -847,11 +827,12 @@
         "Celo",
         "Linea",
         "Litecoin",
-        "Wanchain",
         "X Layer",
         "Astar",
+        "Wanchain",
         "XDC",
         "Doge",
+        "Fantom",
         "Op_Bnb",
         "Noble",
         "Moonriver",
@@ -865,14 +846,13 @@
         "Bitrock",
         "Energi",
         "Odyssey",
-        "Songbird",
-        "Fantom"
+        "Songbird"
       ],
       "chainCount": 36,
-      "tvl": 3911596.3201187165,
-      "volume24h": 101344.56668040762,
-      "volume7d": 247538.99554413476,
-      "volume30d": 782319.2640237433,
+      "tvl": 3504982.8741315673,
+      "volume24h": 39553.8269267562,
+      "volume7d": 374268.78294062876,
+      "volume30d": 700996.5748263135,
       "riskScore": 30,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
@@ -899,10 +879,10 @@
         "Fantom"
       ],
       "chainCount": 12,
-      "tvl": 1206224.6433126025,
-      "volume24h": 44993.88582989172,
-      "volume7d": 129311.70809278477,
-      "volume30d": 241244.9286625205,
+      "tvl": 1053050.8007684806,
+      "volume24h": 7244.659752313788,
+      "volume7d": 138423.72824221503,
+      "volume30d": 210610.16015369614,
       "riskScore": 30,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
@@ -916,29 +896,68 @@
       "slug": "sodax",
       "chains": [
         "Binance",
-        "Ethereum",
+        "Sonic",
         "Arbitrum",
         "Avalanche",
-        "Sonic",
+        "Ethereum",
         "Base",
-        "Optimism",
         "Hyperliquid L1",
+        "Optimism",
         "Klaytn",
         "Polygon",
         "LightLink",
         "Hedera"
       ],
       "chainCount": 12,
-      "tvl": 971223.0072747073,
-      "volume24h": 7306.45501098383,
-      "volume7d": 52227.14666289397,
-      "volume30d": 194244.60145494147,
+      "tvl": 802025.8414539206,
+      "volume24h": 6465.559102025294,
+      "volume7d": 144033.35069541738,
+      "volume30d": 160405.16829078412,
       "riskScore": 30,
       "riskLevel": "MEDIUM",
       "exploitHistory": {
         "found": false
       },
       "url": "https://www.sodax.com/"
+    },
+    {
+      "id": "6042",
+      "name": "Lighter Bridge",
+      "slug": "lighter-bridge",
+      "chains": [
+        "Ethereum",
+        "Arbitrum"
+      ],
+      "chainCount": 2,
+      "tvl": 477315126.8041044,
+      "volume24h": 4486916.480667772,
+      "volume7d": 26394442.873479858,
+      "volume30d": 95463025.36082089,
+      "riskScore": 25,
+      "riskLevel": "LOW",
+      "exploitHistory": {
+        "found": false
+      },
+      "url": "https://app.lighter.xyz"
+    },
+    {
+      "id": "5455",
+      "name": "Nexus BTC",
+      "slug": "nexus-btc",
+      "chains": [
+        "Bitcoin"
+      ],
+      "chainCount": 1,
+      "tvl": 312203771.6629666,
+      "volume24h": 19411089.24263758,
+      "volume7d": 25380000.10999917,
+      "volume30d": 62440754.33259332,
+      "riskScore": 25,
+      "riskLevel": "LOW",
+      "exploitHistory": {
+        "found": false
+      },
+      "url": "https://www.bit.com/"
     },
     {
       "id": "4947",
@@ -948,10 +967,10 @@
         "Bitcoin"
       ],
       "chainCount": 1,
-      "tvl": 370379753.0442128,
-      "volume24h": 15031247.653274748,
-      "volume7d": 103553589.9132927,
-      "volume30d": 74075950.60884257,
+      "tvl": 306612456.4793381,
+      "volume24h": 8299951.548994421,
+      "volume7d": 53107651.31473173,
+      "volume30d": 61322491.29586762,
       "riskScore": 25,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -967,73 +986,16 @@
         "Bitcoin"
       ],
       "chainCount": 1,
-      "tvl": 347843674.53309196,
-      "volume24h": 9421636.405967249,
-      "volume7d": 21351858.722905513,
-      "volume30d": 69568734.9066184,
+      "tvl": 294966318.9063213,
+      "volume24h": 9330967.218832677,
+      "volume7d": 44839219.69736777,
+      "volume30d": 58993263.78126426,
       "riskScore": 25,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": "https://www.lorenzo-protocol.xyz"
-    },
-    {
-      "id": "8014",
-      "name": "Circle Bitcoin",
-      "slug": "circle-bitcoin",
-      "chains": [
-        "Bitcoin"
-      ],
-      "chainCount": 1,
-      "tvl": 298675388.06547004,
-      "volume24h": 12167150.794478202,
-      "volume7d": 44972041.506293334,
-      "volume30d": 59735077.61309401,
-      "riskScore": 25,
-      "riskLevel": "LOW",
-      "exploitHistory": {
-        "found": false
-      },
-      "url": "https://www.circle.com/cirbtc"
-    },
-    {
-      "id": "5455",
-      "name": "Nexus BTC",
-      "slug": "nexus-btc",
-      "chains": [
-        "Bitcoin"
-      ],
-      "chainCount": 1,
-      "tvl": 288731873.9543375,
-      "volume24h": 19075405.36738122,
-      "volume7d": 131192451.21026558,
-      "volume30d": 57746374.7908675,
-      "riskScore": 25,
-      "riskLevel": "LOW",
-      "exploitHistory": {
-        "found": false
-      },
-      "url": "https://www.bit.com/"
-    },
-    {
-      "id": "5534",
-      "name": "Stacks sBTC",
-      "slug": "stacks-sbtc",
-      "chains": [
-        "Bitcoin"
-      ],
-      "chainCount": 1,
-      "tvl": 145802980.4856065,
-      "volume24h": 4440581.805260878,
-      "volume7d": 7364785.9910667455,
-      "volume30d": 29160596.0971213,
-      "riskScore": 25,
-      "riskLevel": "LOW",
-      "exploitHistory": {
-        "found": false
-      },
-      "url": "https://docs.stacks.co/more-guides/sbtc"
     },
     {
       "id": "6772",
@@ -1044,35 +1006,16 @@
         "Flare"
       ],
       "chainCount": 2,
-      "tvl": 143816371.63801277,
-      "volume24h": 3373510.64426054,
-      "volume7d": 6442539.838130858,
-      "volume30d": 28763274.327602554,
+      "tvl": 113238728.32648227,
+      "volume24h": 1952134.9538009707,
+      "volume7d": 24076351.004973274,
+      "volume30d": 22647745.665296454,
       "riskScore": 25,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": "https://fassets.au.cc/"
-    },
-    {
-      "id": "5316",
-      "name": "exSat Staking BTC",
-      "slug": "exsat-staking-btc",
-      "chains": [
-        "Bitcoin"
-      ],
-      "chainCount": 1,
-      "tvl": 128170965.49317345,
-      "volume24h": 4297604.190627273,
-      "volume7d": 9118796.982780885,
-      "volume30d": 25634193.09863469,
-      "riskScore": 25,
-      "riskLevel": "LOW",
-      "exploitHistory": {
-        "found": false
-      },
-      "url": "https://exsat.network/app/bridge"
     },
     {
       "id": "6974",
@@ -1082,10 +1025,10 @@
         "Bitcoin"
       ],
       "chainCount": 1,
-      "tvl": 124299062.76339222,
-      "volume24h": 4398240.7548121605,
-      "volume7d": 23468830.56782889,
-      "volume30d": 24859812.552678447,
+      "tvl": 101378244.34022862,
+      "volume24h": 2055712.69512018,
+      "volume7d": 19424179.902688216,
+      "volume30d": 20275648.868045725,
       "riskScore": 25,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1106,10 +1049,10 @@
         "Blast"
       ],
       "chainCount": 6,
-      "tvl": 22014765.95004891,
-      "volume24h": 239097.407535458,
-      "volume7d": 924688.41944443,
-      "volume30d": 4402953.190009782,
+      "tvl": 18509097.11074049,
+      "volume24h": 1667490.2964905498,
+      "volume7d": 2947420.1602725764,
+      "volume30d": 3701819.4221480982,
       "riskScore": 25,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1132,10 +1075,10 @@
         "BOB"
       ],
       "chainCount": 8,
-      "tvl": 20158010.786087394,
-      "volume24h": 275078.57780678774,
-      "volume7d": 1513226.3848485677,
-      "volume30d": 4031602.157217479,
+      "tvl": 16315169.467062142,
+      "volume24h": 236667.175871895,
+      "volume7d": 3110257.6548970495,
+      "volume30d": 3263033.8934124284,
       "riskScore": 25,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1150,17 +1093,17 @@
       "chains": [
         "Binance",
         "Manta",
-        "Arbitrum",
         "Ethereum",
+        "Arbitrum",
         "Op_Bnb",
         "zkSync Era",
         "Base"
       ],
       "chainCount": 7,
-      "tvl": 5038741.047006239,
-      "volume24h": 23360.4523731827,
-      "volume7d": 189761.59959905106,
-      "volume30d": 1007748.2094012479,
+      "tvl": 4863341.917333253,
+      "volume24h": 101346.77970425371,
+      "volume7d": 169293.46669030192,
+      "volume30d": 972668.3834666506,
       "riskScore": 25,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1181,10 +1124,10 @@
         "Linea"
       ],
       "chainCount": 6,
-      "tvl": 1502498.0502553415,
-      "volume24h": 33771.63893226402,
-      "volume7d": 29212.178760276656,
-      "volume30d": 300499.6100510683,
+      "tvl": 1403285.2538718446,
+      "volume24h": 20682.039359551374,
+      "volume7d": 98274.13348987326,
+      "volume30d": 280657.0507743689,
       "riskScore": 25,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1205,10 +1148,10 @@
         "Sei"
       ],
       "chainCount": 6,
-      "tvl": 1295755.1966771218,
-      "volume24h": 18581.722136476437,
-      "volume7d": 162335.93555302816,
-      "volume30d": 259151.03933542437,
+      "tvl": 1169587.5041907462,
+      "volume24h": 21915.46751461872,
+      "volume7d": 115650.68542178867,
+      "volume30d": 233917.50083814925,
       "riskScore": 25,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1229,10 +1172,10 @@
         "Doge"
       ],
       "chainCount": 6,
-      "tvl": 875857.6338740787,
-      "volume24h": 12823.860887877327,
-      "volume7d": 16363.313466222759,
-      "volume30d": 175171.52677481575,
+      "tvl": 752182.1644528343,
+      "volume24h": 16343.914318703022,
+      "volume7d": 104678.67830975493,
+      "volume30d": 150436.43289056685,
       "riskScore": 25,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1253,16 +1196,40 @@
         "Venom"
       ],
       "chainCount": 6,
-      "tvl": 244678.01348358803,
-      "volume24h": 1252.2112428584933,
-      "volume7d": 12233.900674179402,
-      "volume30d": 48935.60269671761,
+      "tvl": 235446.61566301496,
+      "volume24h": 13.830044074877888,
+      "volume7d": 8883.108636316661,
+      "volume30d": 47089.32313260299,
       "riskScore": 25,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": "https://venombridge.com"
+    },
+    {
+      "id": "9160",
+      "name": "Lucid Labs",
+      "slug": "lucid-labs",
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "Optimism",
+        "Base",
+        "Celo",
+        "Avalanche"
+      ],
+      "chainCount": 6,
+      "tvl": 146655.31573308902,
+      "volume24h": 238.07860961435435,
+      "volume7d": 2307.2311155294756,
+      "volume30d": 29331.063146617806,
+      "riskScore": 25,
+      "riskLevel": "LOW",
+      "exploitHistory": {
+        "found": false
+      },
+      "url": "https://www.lucidlabs.fi"
     },
     {
       "id": "4954",
@@ -1276,10 +1243,10 @@
         "Binance"
       ],
       "chainCount": 5,
-      "tvl": 57240770.60817957,
-      "volume24h": 121363.81848402659,
-      "volume7d": 418656.47091072984,
-      "volume30d": 11448154.121635914,
+      "tvl": 57672895.42996298,
+      "volume24h": 13417.214209397756,
+      "volume7d": 435387.0395980418,
+      "volume30d": 11534579.085992597,
       "riskScore": 20,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1298,10 +1265,10 @@
         "Arbitrum"
       ],
       "chainCount": 4,
-      "tvl": 19696756.41701949,
-      "volume24h": 547170.3827966618,
-      "volume7d": 924504.0187738523,
-      "volume30d": 3939351.283403898,
+      "tvl": 19276106.779658437,
+      "volume24h": 105624.1274848966,
+      "volume7d": 411854.358892233,
+      "volume30d": 3855221.3559316876,
       "riskScore": 20,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1319,16 +1286,16 @@
         "Ethereum"
       ],
       "chainCount": 3,
-      "tvl": 16588226.943049269,
-      "volume24h": 391033.4616055449,
-      "volume7d": 464478.17705820245,
-      "volume30d": 3317645.388609854,
+      "tvl": 14219253.355346188,
+      "volume24h": 395786.5600173028,
+      "volume7d": 2043422.6786600589,
+      "volume30d": 2843850.671069238,
       "riskScore": 20,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
-      "url": "https://wrapped.com"
+      "url": null
     },
     {
       "id": "4998",
@@ -1342,10 +1309,10 @@
         "Ethereum"
       ],
       "chainCount": 5,
-      "tvl": 5218460.131646393,
-      "volume24h": 1060987.2673639865,
-      "volume7d": 150592.7975827108,
-      "volume30d": 1043692.0263292786,
+      "tvl": 4825982.158117668,
+      "volume24h": 28840.237096543522,
+      "volume7d": 362959.88661816856,
+      "volume30d": 965196.4316235336,
       "riskScore": 20,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1363,10 +1330,10 @@
         "Ethereum"
       ],
       "chainCount": 3,
-      "tvl": 4363045.427736394,
-      "volume24h": 0,
-      "volume7d": 123391.30437410246,
-      "volume30d": 872609.0855472789,
+      "tvl": 4623338.442715516,
+      "volume24h": 4881.593518557287,
+      "volume7d": 275821.72188100556,
+      "volume30d": 924667.6885431033,
       "riskScore": 20,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1385,10 +1352,10 @@
         "Arbitrum"
       ],
       "chainCount": 4,
-      "tvl": 2143547.4973054715,
-      "volume24h": 14009.095716135902,
-      "volume7d": 132076.61816150532,
-      "volume30d": 428709.4994610943,
+      "tvl": 1875444.3779696282,
+      "volume24h": 8404.63975452463,
+      "volume7d": 234636.5288976945,
+      "volume30d": 375088.87559392565,
       "riskScore": 20,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1407,10 +1374,10 @@
         "Ethereum"
       ],
       "chainCount": 4,
-      "tvl": 1986407.943606734,
-      "volume24h": 35435.37676750115,
-      "volume7d": 39810.531566578706,
-      "volume30d": 397281.5887213468,
+      "tvl": 1673221.155832638,
+      "volume24h": 20000.13802188558,
+      "volume7d": 264370.3536634395,
+      "volume30d": 334644.2311665276,
       "riskScore": 20,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1428,10 +1395,10 @@
         "Ethereum"
       ],
       "chainCount": 3,
-      "tvl": 1799636.863241196,
-      "volume24h": 651406.1533943394,
-      "volume7d": 1193529.6421221336,
-      "volume30d": 359927.3726482392,
+      "tvl": 553703.1407516208,
+      "volume24h": 4510.280303290682,
+      "volume7d": 361342.86569821334,
+      "volume30d": 110740.62815032416,
       "riskScore": 20,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1447,14 +1414,14 @@
         "Ethereum",
         "Waves",
         "Binance",
-        "Polygon",
-        "Tron"
+        "Tron",
+        "Polygon"
       ],
       "chainCount": 5,
-      "tvl": 533566.6237420042,
-      "volume24h": 14228.741296239785,
-      "volume7d": 16730.59012564558,
-      "volume30d": 106713.32474840083,
+      "tvl": 474983.5390087676,
+      "volume24h": 2160.2010213574454,
+      "volume7d": 52150.939872314695,
+      "volume30d": 94996.70780175352,
       "riskScore": 20,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1474,10 +1441,10 @@
         "Fantom"
       ],
       "chainCount": 5,
-      "tvl": 305379.25996364537,
-      "volume24h": 6913.970843325067,
-      "volume7d": 53991.99695845302,
-      "volume30d": 61075.851992729076,
+      "tvl": 318305.61110639805,
+      "volume24h": 8637.59305409537,
+      "volume7d": 13473.508647442539,
+      "volume30d": 63661.12222127961,
       "riskScore": 20,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1495,16 +1462,54 @@
         "Alephium"
       ],
       "chainCount": 3,
-      "tvl": 193342.68063641485,
-      "volume24h": 1349.8018282155185,
-      "volume7d": 1971.080291344338,
-      "volume30d": 38668.53612728297,
+      "tvl": 173540.8235457115,
+      "volume24h": 7735.980890473255,
+      "volume7d": 17773.781639644425,
+      "volume30d": 34708.1647091423,
       "riskScore": 20,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": null
+    },
+    {
+      "id": "5316",
+      "name": "exSat Staking BTC",
+      "slug": "exsat-staking-btc",
+      "chains": [
+        "Bitcoin"
+      ],
+      "chainCount": 1,
+      "tvl": 81557566.53033495,
+      "volume24h": 13844694.111791382,
+      "volume7d": 29757720.652918726,
+      "volume30d": 16311513.30606699,
+      "riskScore": 15,
+      "riskLevel": "LOW",
+      "exploitHistory": {
+        "found": false
+      },
+      "url": "https://exsat.network/app/bridge"
+    },
+    {
+      "id": "8014",
+      "name": "Circle Bitcoin",
+      "slug": "circle-bitcoin",
+      "chains": [
+        "Bitcoin"
+      ],
+      "chainCount": 1,
+      "tvl": 78267711.05719532,
+      "volume24h": 2055778.5491656356,
+      "volume7d": 57805514.821615845,
+      "volume30d": 15653542.211439066,
+      "riskScore": 15,
+      "riskLevel": "LOW",
+      "exploitHistory": {
+        "found": false
+      },
+      "url": "https://www.circle.com/cirbtc"
     },
     {
       "id": "6822",
@@ -1514,16 +1519,35 @@
         "Bitcoin"
       ],
       "chainCount": 1,
-      "tvl": 82768411.51955634,
-      "volume24h": 2862097.5441205488,
-      "volume7d": 4339744.471288883,
-      "volume30d": 16553682.303911269,
+      "tvl": 67551191.51515919,
+      "volume24h": 2262362.432424522,
+      "volume7d": 12419488.594419431,
+      "volume30d": 13510238.30303184,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": "https://www.bitget.com/"
+    },
+    {
+      "id": "5534",
+      "name": "Stacks sBTC",
+      "slug": "stacks-sbtc",
+      "chains": [
+        "Bitcoin"
+      ],
+      "chainCount": 1,
+      "tvl": 53807866.5821088,
+      "volume24h": 1685024.540296856,
+      "volume7d": 33950340.374653526,
+      "volume30d": 10761573.316421762,
+      "riskScore": 15,
+      "riskLevel": "LOW",
+      "exploitHistory": {
+        "found": false
+      },
+      "url": "https://docs.stacks.co/more-guides/sbtc"
     },
     {
       "id": "7730",
@@ -1533,35 +1557,16 @@
         "Arbitrum"
       ],
       "chainCount": 1,
-      "tvl": 46670068.34188437,
-      "volume24h": 30965.805624516135,
-      "volume7d": 1168685.174115115,
-      "volume30d": 9334013.668376874,
+      "tvl": 46525942.6336813,
+      "volume24h": 87442.23950416569,
+      "volume7d": 143680.6216518138,
+      "volume30d": 9305188.52673626,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": "https://txflow.com/"
-    },
-    {
-      "id": "6754",
-      "name": "OKX xBTC",
-      "slug": "okx-xbtc",
-      "chains": [
-        "Bitcoin"
-      ],
-      "chainCount": 1,
-      "tvl": 45348854.77111061,
-      "volume24h": 1604154.666997615,
-      "volume7d": 271285.0755364115,
-      "volume30d": 9069770.954222122,
-      "riskScore": 15,
-      "riskLevel": "LOW",
-      "exploitHistory": {
-        "found": false
-      },
-      "url": "https://www.okx.com/xbtc#transparency"
     },
     {
       "id": "5599",
@@ -1571,16 +1576,35 @@
         "Ethereum"
       ],
       "chainCount": 1,
-      "tvl": 45292901.64986578,
-      "volume24h": 53334.94533224121,
-      "volume7d": 6567822.060448531,
-      "volume30d": 9058580.329973156,
+      "tvl": 43565802.295548804,
+      "volume24h": 141180.48449071246,
+      "volume7d": 1669687.4086415046,
+      "volume30d": 8713160.45910976,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": "https://grvt.io"
+    },
+    {
+      "id": "6754",
+      "name": "OKX xBTC",
+      "slug": "okx-xbtc",
+      "chains": [
+        "Bitcoin"
+      ],
+      "chainCount": 1,
+      "tvl": 38066176.63905449,
+      "volume24h": 1452650.0959076763,
+      "volume7d": 6113135.901214258,
+      "volume30d": 7613235.327810898,
+      "riskScore": 15,
+      "riskLevel": "LOW",
+      "exploitHistory": {
+        "found": false
+      },
+      "url": "https://www.okx.com/xbtc#transparency"
     },
     {
       "id": "9101",
@@ -1590,16 +1614,35 @@
         "Solana"
       ],
       "chainCount": 1,
-      "tvl": 22258437.398768682,
-      "volume24h": 100697.54456541975,
-      "volume7d": 117550.60838421293,
-      "volume30d": 4451687.479753736,
+      "tvl": 20334491.763462953,
+      "volume24h": 157123.0941625152,
+      "volume7d": 1757646.1444072032,
+      "volume30d": 4066898.352692591,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": "https://app.pacifica.fi"
+    },
+    {
+      "id": "3648",
+      "name": "Paradex Bridge",
+      "slug": "paradex-bridge",
+      "chains": [
+        "Ethereum"
+      ],
+      "chainCount": 1,
+      "tvl": 19127814.622088484,
+      "volume24h": 109970.48029730079,
+      "volume7d": 559531.0358804015,
+      "volume30d": 3825562.924417697,
+      "riskScore": 15,
+      "riskLevel": "LOW",
+      "exploitHistory": {
+        "found": false
+      },
+      "url": "https://app.paradex.trade/r/defillama"
     },
     {
       "id": "8029",
@@ -1609,10 +1652,10 @@
         "Bittensor"
       ],
       "chainCount": 1,
-      "tvl": 20820880.721568894,
-      "volume24h": 588118.6306384252,
-      "volume7d": 1782839.824538327,
-      "volume30d": 4164176.1443137787,
+      "tvl": 17772344.257326864,
+      "volume24h": 229588.29582032797,
+      "volume7d": 2434965.998337847,
+      "volume30d": 3554468.851465373,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1628,35 +1671,16 @@
         "Bitcoin"
       ],
       "chainCount": 1,
-      "tvl": 20234424.92407885,
-      "volume24h": 829902.568085408,
-      "volume7d": 1134905.7130417668,
-      "volume30d": 4046884.98481577,
+      "tvl": 16546588.665343393,
+      "volume24h": 499991.69307009684,
+      "volume7d": 3058132.6533350544,
+      "volume30d": 3309317.7330686785,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": "https://obelisk.nodedao.com"
-    },
-    {
-      "id": "3648",
-      "name": "Paradex Bridge",
-      "slug": "paradex-bridge",
-      "chains": [
-        "Ethereum"
-      ],
-      "chainCount": 1,
-      "tvl": 19704206.396801308,
-      "volume24h": 22353.748561970246,
-      "volume7d": 364714.0620087358,
-      "volume30d": 3940841.2793602617,
-      "riskScore": 15,
-      "riskLevel": "LOW",
-      "exploitHistory": {
-        "found": false
-      },
-      "url": "https://app.paradex.trade/r/defillama"
     },
     {
       "id": "1245",
@@ -1667,10 +1691,10 @@
         "Ethereum"
       ],
       "chainCount": 2,
-      "tvl": 15267972.419245254,
-      "volume24h": 557911.0888167864,
-      "volume7d": 893329.3140038551,
-      "volume30d": 3053594.483849051,
+      "tvl": 12482977.738169242,
+      "volume24h": 482127.9951545279,
+      "volume7d": 2221158.1012420356,
+      "volume30d": 2496595.5476338486,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1686,10 +1710,10 @@
         "Ethereum"
       ],
       "chainCount": 1,
-      "tvl": 10857343.477688063,
-      "volume24h": 173688.14193413124,
-      "volume7d": 530602.5393119307,
-      "volume30d": 2171468.695537613,
+      "tvl": 10017016.519130297,
+      "volume24h": 68030.03304956715,
+      "volume7d": 761454.2950884063,
+      "volume30d": 2003403.3038260594,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1706,10 +1730,10 @@
         "Bitcoin"
       ],
       "chainCount": 2,
-      "tvl": 7741583.798363798,
-      "volume24h": 233385.47103326637,
-      "volume7d": 356861.06222832546,
-      "volume30d": 1548316.7596727598,
+      "tvl": 6179734.846549926,
+      "volume24h": 176787.96347285635,
+      "volume7d": 1246749.0689194107,
+      "volume30d": 1235946.9693099854,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1725,10 +1749,10 @@
         "Ethereum"
       ],
       "chainCount": 1,
-      "tvl": 6307566.307919211,
-      "volume24h": 87803.74303445565,
-      "volume7d": 251372.25410564884,
-      "volume30d": 1261513.2615838423,
+      "tvl": 5853479.154824734,
+      "volume24h": 68645.10094840886,
+      "volume7d": 421397.0262627431,
+      "volume30d": 1170695.830964947,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1744,36 +1768,16 @@
         "Ethereum"
       ],
       "chainCount": 1,
-      "tvl": 6227188.838734563,
-      "volume24h": 237522.1442631479,
-      "volume7d": 572303.7358418583,
-      "volume30d": 1245437.7677469128,
+      "tvl": 4679523.1254837075,
+      "volume24h": 12176.153382860264,
+      "volume7d": 1163018.7686980993,
+      "volume30d": 935904.6250967416,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": "https://mezo.org"
-    },
-    {
-      "id": "7343",
-      "name": "Citrea Bridge",
-      "slug": "citrea-bridge",
-      "chains": [
-        "Bitcoin",
-        "Ethereum"
-      ],
-      "chainCount": 2,
-      "tvl": 5361965.251421847,
-      "volume24h": 226905803.59595627,
-      "volume7d": 1184401.0665024037,
-      "volume30d": 1072393.0502843696,
-      "riskScore": 15,
-      "riskLevel": "LOW",
-      "exploitHistory": {
-        "found": false
-      },
-      "url": "https://citrea.xyz/bridge"
     },
     {
       "id": "3293",
@@ -1784,10 +1788,10 @@
         "Ethereum"
       ],
       "chainCount": 2,
-      "tvl": 5099361.758850949,
-      "volume24h": 246044.2740366764,
-      "volume7d": 380463.8809713611,
-      "volume30d": 1019872.3517701898,
+      "tvl": 4516057.748914538,
+      "volume24h": 101339.79272131043,
+      "volume7d": 516581.234793554,
+      "volume30d": 903211.5497829076,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1796,23 +1800,24 @@
       "url": "https://www.gravitybridge.net"
     },
     {
-      "id": "6310",
-      "name": "tzBTC",
-      "slug": "tzbtc",
+      "id": "7343",
+      "name": "Citrea Bridge",
+      "slug": "citrea-bridge",
       "chains": [
-        "Bitcoin"
+        "Bitcoin",
+        "Ethereum"
       ],
-      "chainCount": 1,
-      "tvl": 4836428.744890257,
-      "volume24h": 138669.8974742735,
-      "volume7d": 267203.08286378335,
-      "volume30d": 967285.7489780514,
+      "chainCount": 2,
+      "tvl": 4444159.6810910255,
+      "volume24h": 139432.62425412654,
+      "volume7d": 772014.9276591551,
+      "volume30d": 888831.9362182051,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
-      "url": "https://tzbtc.io/transparency"
+      "url": "https://citrea.xyz/bridge"
     },
     {
       "id": "349",
@@ -1822,16 +1827,35 @@
         "Ethereum"
       ],
       "chainCount": 1,
-      "tvl": 4379647.103388451,
-      "volume24h": 16628.45429433124,
-      "volume7d": 49481.364531462306,
-      "volume30d": 875929.4206776903,
+      "tvl": 4289929.140695113,
+      "volume24h": 39232.49228318269,
+      "volume7d": 93202.70595227343,
+      "volume30d": 857985.8281390226,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": "https://injective.com"
+    },
+    {
+      "id": "6310",
+      "name": "tzBTC",
+      "slug": "tzbtc",
+      "chains": [
+        "Bitcoin"
+      ],
+      "chainCount": 1,
+      "tvl": 3957711.9840974635,
+      "volume24h": 124485.5707518936,
+      "volume7d": 719065.2521224838,
+      "volume30d": 791542.3968194928,
+      "riskScore": 15,
+      "riskLevel": "LOW",
+      "exploitHistory": {
+        "found": false
+      },
+      "url": "https://tzbtc.io/transparency"
     },
     {
       "id": "5323",
@@ -1841,10 +1865,10 @@
         "Bitcoin"
       ],
       "chainCount": 1,
-      "tvl": 1921466.5716904101,
-      "volume24h": 77893.62672580186,
-      "volume7d": 107054.49094226192,
-      "volume30d": 384293.31433808204,
+      "tvl": 1570511.6532459892,
+      "volume24h": 35097.385849783546,
+      "volume7d": 289500.53284863284,
+      "volume30d": 314102.33064919786,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1860,35 +1884,16 @@
         "Bitcoin"
       ],
       "chainCount": 1,
-      "tvl": 1684971.004079881,
-      "volume24h": 48616.60915692955,
-      "volume7d": 8019.181609665376,
-      "volume30d": 336994.2008159762,
+      "tvl": 1319791.5232540201,
+      "volume24h": 33614.34092618092,
+      "volume7d": 286035.06059943215,
+      "volume30d": 263958.304650804,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": "https://app.hemi.xyz/en/tunnel/"
-    },
-    {
-      "id": "4558",
-      "name": "BOB Bridge",
-      "slug": "bob-bridge",
-      "chains": [
-        "Ethereum"
-      ],
-      "chainCount": 1,
-      "tvl": 1669092.1586289995,
-      "volume24h": 47934.00865930296,
-      "volume7d": 103707.02675592808,
-      "volume30d": 333818.4317257999,
-      "riskScore": 15,
-      "riskLevel": "LOW",
-      "exploitHistory": {
-        "found": false
-      },
-      "url": "https://www.gobob.xyz"
     },
     {
       "id": "130",
@@ -1899,10 +1904,10 @@
         "Ethereum"
       ],
       "chainCount": 2,
-      "tvl": 1312348.125580333,
-      "volume24h": 53259.47090999367,
-      "volume7d": 72305.97355511115,
-      "volume30d": 262469.6251160666,
+      "tvl": 1072451.930348574,
+      "volume24h": 32406.501861883557,
+      "volume7d": 196043.36124289274,
+      "volume30d": 214490.3860697148,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -1918,35 +1923,16 @@
         "TON"
       ],
       "chainCount": 1,
-      "tvl": 1168237.1055152768,
-      "volume24h": 9030.696163082814,
-      "volume7d": 38423.152947503615,
-      "volume30d": 233647.42110305536,
+      "tvl": 1013445.291205395,
+      "volume24h": 7074.444273562899,
+      "volume7d": 134281.8462013302,
+      "volume30d": 202689.058241079,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": "https://tac.build"
-    },
-    {
-      "id": "5674",
-      "name": "Coffer Network",
-      "slug": "coffer-network",
-      "chains": [
-        "Bitcoin"
-      ],
-      "chainCount": 1,
-      "tvl": 1086681.1116985267,
-      "volume24h": 44826.60082371941,
-      "volume7d": 60583.290664915374,
-      "volume30d": 217336.22233970533,
-      "riskScore": 15,
-      "riskLevel": "LOW",
-      "exploitHistory": {
-        "found": false
-      },
-      "url": "https://www.coffer.network"
     },
     {
       "id": "8407",
@@ -1956,35 +1942,16 @@
         "Solana"
       ],
       "chainCount": 1,
-      "tvl": 933120.3907974273,
-      "volume24h": 2951.329438990679,
-      "volume7d": 27825.065148998485,
-      "volume30d": 186624.07815948548,
+      "tvl": 921809.2301158464,
+      "volume24h": 10812.241186216688,
+      "volume7d": 9922.731777261417,
+      "volume30d": 184361.8460231693,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": "https://app.n1.xyz/"
-    },
-    {
-      "id": "7470",
-      "name": "Conduit Bridge",
-      "slug": "conduit-bridge",
-      "chains": [
-        "Ethereum"
-      ],
-      "chainCount": 1,
-      "tvl": 909984.2293998083,
-      "volume24h": 23171.56215950388,
-      "volume7d": 35463.84496325634,
-      "volume30d": 181996.84587996168,
-      "riskScore": 15,
-      "riskLevel": "LOW",
-      "exploitHistory": {
-        "found": false
-      },
-      "url": "https://www.conduit.xyz/"
     },
     {
       "id": "8499",
@@ -1994,16 +1961,35 @@
         "Base"
       ],
       "chainCount": 1,
-      "tvl": 869263.4262507515,
-      "volume24h": 19.357700975298933,
-      "volume7d": 124382.84936008434,
-      "volume30d": 173852.6852501503,
+      "tvl": 891571.5541089082,
+      "volume24h": 3452.695246202181,
+      "volume7d": 22918.30232904281,
+      "volume30d": 178314.31082178163,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": "https://xo.market"
+    },
+    {
+      "id": "4558",
+      "name": "BOB Bridge",
+      "slug": "bob-bridge",
+      "chains": [
+        "Ethereum"
+      ],
+      "chainCount": 1,
+      "tvl": 731221.3750667288,
+      "volume24h": 17160.123977645915,
+      "volume7d": 410096.92203022883,
+      "volume30d": 146244.27501334576,
+      "riskScore": 15,
+      "riskLevel": "LOW",
+      "exploitHistory": {
+        "found": false
+      },
+      "url": "https://www.gobob.xyz"
     },
     {
       "id": "3030",
@@ -2014,10 +2000,10 @@
         "XDC"
       ],
       "chainCount": 2,
-      "tvl": 399304.6829945764,
-      "volume24h": 8280.553798630124,
-      "volume7d": 27032.797826599,
-      "volume30d": 79860.93659891529,
+      "tvl": 381388.296159278,
+      "volume24h": 303.27098562929604,
+      "volume7d": 18448.48386919113,
+      "volume30d": 76277.6592318556,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
@@ -2033,16 +2019,35 @@
         "Ethereum"
       ],
       "chainCount": 1,
-      "tvl": 310655.6417865595,
-      "volume24h": 3009.5166523211224,
-      "volume7d": 11673.837426249833,
-      "volume30d": 62131.1283573119,
+      "tvl": 292608.7647099467,
+      "volume24h": 3564.49213746139,
+      "volume7d": 17434.81490503985,
+      "volume30d": 58521.75294198934,
       "riskScore": 15,
       "riskLevel": "LOW",
       "exploitHistory": {
         "found": false
       },
       "url": "https://apechain.com/portal#bridge"
+    },
+    {
+      "id": "7317",
+      "name": "Pepu Bridge",
+      "slug": "pepu-bridge",
+      "chains": [
+        "Ethereum"
+      ],
+      "chainCount": 1,
+      "tvl": 184259.05943239934,
+      "volume24h": 91.91583299443884,
+      "volume7d": 15930.5513820005,
+      "volume30d": 36851.81188647987,
+      "riskScore": 15,
+      "riskLevel": "LOW",
+      "exploitHistory": {
+        "found": false
+      },
+      "url": "https://pepubridge.com/"
     }
   ]
 }
